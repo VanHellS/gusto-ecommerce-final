@@ -1,0 +1,168 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #fafafa;
+  color: #000;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  background-color: #fff;
+}
+
+.logo { height: 50px; }
+.nav-center h2 { font-weight: 500; font-size: 18px; }
+.nav-right { display: flex; gap: 20px; }
+.icon { width: 20px; height: 20px; cursor: pointer; }
+
+.catalog-container {
+  display: flex;
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+  gap: 50px;
+}
+
+.sidebar {
+  width: 250px;
+  flex-shrink: 0;
+}
+
+.page-title {
+  font-size: 32px;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.filter-box {
+  background: #fff;
+  border: 1px solid #eaeaea;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.search-filter {
+  display: flex;
+  align-items: center;
+  padding: 15px;
+  border-bottom: 1px solid #eaeaea;
+  background: #fdfdfd;
+}
+
+.search-filter input {
+  border: none;
+  background: transparent;
+  outline: none;
+  margin-left: 10px;
+  font-size: 14px;
+}
+
+.search-icon {
+  width: 16px;
+  opacity: 0.5;
+}
+
+.filter-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  border-bottom: 1px solid #eaeaea;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.filter-item.no-border {
+  border-bottom: none;
+}
+
+.products-area {
+  flex-grow: 1;
+}
+
+.sort-bar {
+  text-align: right;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.sort-bar b {
+  font-weight: 600;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.grid-item {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.img-wrapper {
+  background: #f9f9f9;
+  text-align: center;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.img-wrapper img {
+  width: 100%;
+  max-width: 150px;
+}
+
+.grid-item h4 {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.old-price {
+  font-size: 12px;
+  color: #888;
+  text-decoration: line-through;
+  display: block;
+}
+
+.new-price {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.footer-dark {
+  background: #222;
+  color: #fff;
+  padding: 50px 20px;
+  text-align: center;
+  margin-top: 60px;
+}
+
+.footer-sec {
+  margin-bottom: 30px;
+}
+
+.footer-sec p {
+  color: #888;
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+
+.footer-sec img {
+  max-width: 400px;
+  width: 90%;
+}
+
+.ship-img {
+  max-width: 80px !important;
+}

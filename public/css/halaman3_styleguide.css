@@ -1,0 +1,14 @@
+:root {
+  --headings-font-family: 'Archivo Black', sans-serif;
+  --headings-font-weight: 400;
+  --headings-font-size: 12px;
+  --headings-letter-spacing: 0px;
+  --headings-line-height: normal;
+  --headings-font-style: normal;
+  --body-text-font-family: 'Poppins', sans-serif;
+  --body-text-font-weight: 400;
+  --body-text-font-size: 12px;
+  --body-text-letter-spacing: 0px;
+  --body-text-line-height: normal;
+  --body-text-font-style: normal;
+}
